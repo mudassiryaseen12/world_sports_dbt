@@ -1,0 +1,33 @@
+team_id,team_name,country_code,sport_id
+1,Brazil National Cricket Team,BRA,1
+2,United States National Cricket Team,USA,1
+3,Germany National Cricket Team,GER,1
+4,South Africa National Cricket Team,RSA,1
+5,Pakistan National Cricket Team,PAK,1
+6,India National Cricket Team,IND,1
+7,China National Cricket Team,CHN,1
+8,Japan National Cricket Team,JPN,1
+9,Brazil National Football Team,BRA,2
+10,Japan National Football Team,JPN,2
+11,Pakistan National Football Team,PAK,2
+12,China National Football Team,CHN,2
+13,Great Britain National Football Team,GBR,2
+14,Spain National Football Team,ESP,2
+15,India National Football Team,IND,2
+16,Germany National Football Team,GER,2
+17,Germany National Hockey Team,GER,3
+18,India National Hockey Team,IND,3
+19,Great Britain National Hockey Team,GBR,3
+20,New Zealand National Hockey Team,NZL,3
+21,China National Hockey Team,CHN,3
+22,Kenya National Hockey Team,KEN,3
+23,Pakistan National Hockey Team,PAK,3
+24,Argentina National Hockey Team,ARG,3
+25,Great Britain National Basketball Team,GBR,8
+26,South Africa National Basketball Team,RSA,8
+27,New Zealand National Basketball Team,NZL,8
+28,Japan National Basketball Team,JPN,8
+29,Pakistan National Basketball Team,PAK,8
+30,Argentina National Basketball Team,ARG,8
+31,Germany National Basketball Team,GER,8
+32,Spain National Basketball Team,ESP,8

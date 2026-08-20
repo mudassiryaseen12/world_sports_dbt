@@ -1,0 +1,9 @@
+sport_id,sport_name,sport_type
+1,Cricket,Team
+2,Football,Team
+3,Hockey,Team
+4,Athletics,Individual
+5,Tennis,Individual
+6,Badminton,Individual
+7,Swimming,Individual
+8,Basketball,Team

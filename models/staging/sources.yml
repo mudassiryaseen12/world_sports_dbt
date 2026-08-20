@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: athletes
+        description: ""
+      - name: countries
+        description: ""
+      - name: events
+        description: ""
+      - name: results
+        description: ""
+      - name: sponsors
+        description: ""
+      - name: sports
+        description: ""
+      - name: teams
+        description: ""

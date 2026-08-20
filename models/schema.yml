@@ -1,0 +1,70 @@
+
+version: 2
+
+models:
+  - name: stg_athletes
+    description: "Staging model for athletes."
+    columns:
+      - name: athlete_id
+        description: "Primary key of athlete"
+        data_tests:
+          - not_null
+          - unique
+
+
+
+  - name: stg_events
+    description: "Staging model for events"
+
+    columns:
+      - name: event_id
+        description: "Primary key of event"
+        data_tests:
+          - not_null
+          - unique
+
+
+  - name: stg_results
+    description: "Staging model for results"
+
+    columns:
+      - name: result_id
+        description: "Primary key of result"
+        data_tests:
+          - not_null
+          - unique
+
+
+  - name: stg_sponsors
+    description: "Staging model for sponsors"
+
+    columns:
+      - name: sponsor_id
+        description: "Primary key of sponsor"
+        data_tests:
+          - not_null
+          - unique
+
+
+  - name: stg_sports
+    description: "Staging model for sports"
+
+    columns:
+      - name: sport_id
+        description: "Primary key of sport"
+        data_tests:
+          - not_null
+          - unique
+
+
+  - name: stg_teams
+    description: "Staging model for teams"
+
+    columns:
+      - name: team_id
+        description: "Primary key of team"
+        data_tests:
+          - not_null
+          - unique          
+
+

@@ -1,0 +1,27 @@
+
+name: 'world_sports_dbt'
+version: '1.0.0'
+
+profile: 'world_sports_dbt'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+
+
+models:
+  world_sports_dbt:
+    staging:
+      +schema: staging
+      +materialized: table
+    dw:
+      +schema: dw
+      +materialized: table
+

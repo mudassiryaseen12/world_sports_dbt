@@ -1,0 +1,36 @@
+event_id,event_name,sport_id,host_country,start_date,end_date
+1,2019 Hockey Premier League Final,3,IND,2019-07-13,2019-07-18
+2,2019 Athletics International Series,4,ESP,2019-05-28,2019-06-01
+3,2019 Tennis World Championship,5,NZL,2019-05-21,2019-05-28
+4,2019 Badminton Grand Slam,6,GER,2019-09-11,2019-09-20
+5,2020 Cricket World Championship,1,ESP,2020-07-18,2020-08-07
+6,2020 Football Olympic Games,2,PAK,2020-07-15,2020-07-22
+7,2020 Athletics World Championship,4,KEN,2020-09-05,2020-09-13
+8,2020 Tennis Premier League Final,5,AUS,2020-05-09,2020-05-20
+9,2020 Badminton World Cup,6,AUS,2020-08-18,2020-09-02
+10,2020 Swimming Continental Cup,7,IND,2020-04-17,2020-05-05
+11,2020 Basketball Global Invitational,8,KEN,2020-06-25,2020-07-12
+12,2021 Cricket World Cup,1,GBR,2021-02-06,2021-02-19
+13,2021 Football Premier League Final,2,GBR,2021-06-09,2021-06-18
+14,2021 Tennis International Series,5,ARG,2021-09-07,2021-09-22
+15,2021 Badminton World Championship,6,FRA,2021-05-19,2021-06-02
+16,2021 Swimming World Cup,7,IND,2021-05-08,2021-05-23
+17,2021 Basketball Global Invitational,8,GER,2021-05-28,2021-05-31
+18,2022 Cricket International Series,1,ARG,2022-08-19,2022-09-06
+19,2022 Football International Series,2,KEN,2022-09-28,2022-10-15
+20,2022 Athletics Olympic Games,4,GBR,2022-03-05,2022-03-24
+21,2022 Badminton Global Invitational,6,IND,2022-09-25,2022-09-29
+22,2022 Swimming Continental Cup,7,GBR,2022-10-02,2022-10-14
+23,2023 Football International Series,2,ARG,2023-02-04,2023-02-09
+24,2023 Hockey World Cup,3,GER,2023-05-08,2023-05-11
+25,2023 Athletics Grand Slam,4,FRA,2023-05-11,2023-05-21
+26,2023 Tennis World Cup,5,CHN,2023-04-01,2023-04-17
+27,2023 Swimming World Championship,7,GBR,2023-08-22,2023-09-07
+28,2023 Basketball World Cup,8,RSA,2023-07-12,2023-07-22
+29,2024 Cricket Premier League Final,1,ARG,2024-07-12,2024-07-27
+30,2024 Football Grand Slam,2,ARG,2024-09-03,2024-09-12
+31,2024 Hockey World Cup,3,AUS,2024-04-08,2024-04-25
+32,2024 Athletics Grand Slam,4,IND,2024-10-16,2024-10-24
+33,2024 Badminton World Championship,6,JPN,2024-03-13,2024-03-17
+34,2024 Swimming Continental Cup,7,GER,2024-01-23,2024-01-27
+35,2024 Basketball Global Invitational,8,KEN,2024-06-24,2024-06-30
