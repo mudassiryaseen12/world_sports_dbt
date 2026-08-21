@@ -1,0 +1,67 @@
+version: 2
+
+models:
+  - name: dim_athletes
+    columns:
+      - name: athlete_sk
+        tests:
+          - not_null
+          - unique
+
+      - name: gender
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['M', 'F']
+
+      - name: country_code
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_countries')
+                field: country_code
+
+  - name: fact_event_results
+    columns:
+
+      - name: result_id_sk
+        tests:
+          - not_null
+          - unique
+
+      - name: result_id_nk
+        tests:
+          - not_null
+          - unique
+
+      - name: event_sk
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_events')
+                field: event_sk
+
+      - name: athlete_sk
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_athletes')
+                field: athlete_sk
+
+      - name: team_sk
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_teams')
+                field: team_sk
+
+      - name: participant_type
+        tests:
+          - not_null
+
+      - name: final_rank
+        tests:
+          - not_null
+           
